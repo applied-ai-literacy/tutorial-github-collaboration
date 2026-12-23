@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Collaboration is at the heart of open and transparent scholarship. GitHub provides a shared workspace where teams can write, review, and publish research together while preserving version history and accountability.  
 This tutorial introduces the essentials of **collaborative academic work using GitHub**. You’ll learn how to create repositories, use branches and pull requests, document contributions, and apply open licenses.  
 By the end, you’ll understand how GitHub supports equitable and transparent research collaboration—whether you’re managing datasets, co-authoring papers, or publishing reproducible workflows.
@@ -99,5 +101,4 @@ By the end, you’ll understand how GitHub supports equitable and transparent re
 - [ ] Added documentation and open license.  
 - [ ] Reflected on collaborative workflow in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
