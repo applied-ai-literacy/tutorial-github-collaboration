@@ -1,0 +1,18 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: GitHub Collaboration Basics
+description: Learn how scholars can write, review and publish together on GitHub. You create a repository,
+  suggest and merge changes through pull requests, and add documentation and an open license.
+topics:
+  - data-workflows
+tools:
+  - GitHub
+difficulty: Beginner
+duration: About 1 hour
+needs: A free GitHub account.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
