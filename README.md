@@ -14,7 +14,7 @@ By the end, you’ll understand how GitHub supports equitable and transparent re
 - Work with branches and pull requests to coordinate edits and contributions.  
 - Use issues and discussions to track progress and feedback.  
 - Apply documentation, licensing, and accessibility best practices.  
-- Reflect on collaborative version control in `/deliverables/REFLECTION.md`.
+- Reflect on collaborative version control in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
 - **GitHub Desktop (Education Tier)** – a visual tool for managing commits, branches, and repositories.  
@@ -94,10 +94,10 @@ By the end, you’ll understand how GitHub supports equitable and transparent re
 - **License not recognized?** Use GitHub’s built-in license template selector for proper formatting.  
 
 ## Deliverable Checklist
-- [x] Created and cloned a new repository.  
-- [x] Practiced branching, committing, and pull requests.  
-- [x] Added documentation and open license.  
-- [x] Reflected on collaborative workflow in `/deliverables/REFLECTION.md`.  
+- [ ] Created and cloned a new repository.  
+- [ ] Practiced branching, committing, and pull requests.  
+- [ ] Added documentation and open license.  
+- [ ] Reflected on collaborative workflow in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
